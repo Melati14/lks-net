@@ -1,0 +1,13 @@
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS-NET.csproj.AssemblyReference.cache
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS_NET.LoginForm.resources
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS_NET.Properties.Resources.resources
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS-NET.csproj.GenerateResource.cache
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS-NET.csproj.CoreCompileInputs.cache
+C:\lks-2026\LKS-NET\LKS-NET\bin\Debug\LKS-NET.exe.config
+C:\lks-2026\LKS-NET\LKS-NET\bin\Debug\LKS-NET.exe
+C:\lks-2026\LKS-NET\LKS-NET\bin\Debug\LKS-NET.pdb
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS-NET.exe
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS-NET.pdb
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS_NET.DashboardForm.resources
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS_NET.TaskForm.resources
+C:\lks-2026\LKS-NET\LKS-NET\obj\Debug\LKS_NET.ReportForm.resources
