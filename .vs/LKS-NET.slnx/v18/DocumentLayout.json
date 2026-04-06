@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\lks-2026\\LKS-NET\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|c:\\lks-2026\\lks-net\\lks-net\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|solutionrelative:lks-net\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|c:\\lks-2026\\lks-net\\lks-net\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|solutionrelative:lks-net\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,7 +23,7 @@
       "RelativeMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|solutionrelative:lks-net\\reportform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|c:\\lks-2026\\lks-net\\lks-net\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|C:\\lks-2026\\LKS-NET\\lks-net\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{711503DB-872E-4058-A035-33B68E958974}|LKS-NET\\LKS-NET.csproj|solutionrelative:lks-net\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
@@ -58,11 +62,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "data.cs",
+              "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\data.cs",
+              "RelativeDocumentMoniker": "LKS-NET\\data.cs",
+              "ToolTip": "C:\\lks-2026\\LKS-NET\\LKS-NET\\data.cs",
+              "RelativeToolTip": "LKS-NET\\data.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBgAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T00:37:53.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "DashboardForm.cs [Design]",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\DashboardForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\DashboardForm.cs",
@@ -74,7 +91,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ReportForm.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\ReportForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\ReportForm.cs",
@@ -82,12 +99,11 @@
               "RelativeToolTip": "LKS-NET\\ReportForm.cs",
               "ViewState": "AgIAADIAAAAAAAAAAAAqwEEAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-04T07:43:00.865Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-04T07:43:00.865Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "LoginForm.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\LoginForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\LoginForm.cs",
@@ -95,12 +111,11 @@
               "RelativeToolTip": "LKS-NET\\LoginForm.cs",
               "ViewState": "AgIAAFYAAAAAAAAAAAAwwGIAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T05:28:33.722Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T05:28:33.722Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "DashboardForm.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\DashboardForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\DashboardForm.cs",
@@ -113,19 +128,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ReportForm.cs [Design]",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\ReportForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\ReportForm.cs",
               "ToolTip": "C:\\lks-2026\\LKS-NET\\LKS-NET\\ReportForm.cs [Design]",
               "RelativeToolTip": "LKS-NET\\ReportForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-04T07:35:33.495Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-04-04T07:35:33.495Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "TaskForm.Designer.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\TaskForm.Designer.cs",
               "RelativeDocumentMoniker": "LKS-NET\\TaskForm.Designer.cs",
@@ -137,7 +151,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "TaskForm.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\TaskForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\TaskForm.cs",
@@ -149,7 +163,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "TaskForm.cs [Design]",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\TaskForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\TaskForm.cs",
@@ -160,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "LoginForm.Designer.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\LoginForm.Designer.cs",
               "RelativeDocumentMoniker": "LKS-NET\\LoginForm.Designer.cs",
@@ -168,12 +182,11 @@
               "RelativeToolTip": "LKS-NET\\LoginForm.Designer.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAIwFwAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T13:00:00.033Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-03T13:00:00.033Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "DatabaseHelper.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\DatabaseHelper.cs",
               "RelativeDocumentMoniker": "LKS-NET\\DatabaseHelper.cs",
@@ -185,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "UserSession.cs",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\UserSession.cs",
               "RelativeDocumentMoniker": "LKS-NET\\UserSession.cs",
@@ -197,15 +210,14 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "LoginForm.cs [Design]",
               "DocumentMoniker": "C:\\lks-2026\\LKS-NET\\LKS-NET\\LoginForm.cs",
               "RelativeDocumentMoniker": "LKS-NET\\LoginForm.cs",
               "ToolTip": "C:\\lks-2026\\LKS-NET\\LKS-NET\\LoginForm.cs [Design]",
               "RelativeToolTip": "LKS-NET\\LoginForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-03T05:28:31.761Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-04-03T05:28:31.761Z"
             }
           ]
         }
